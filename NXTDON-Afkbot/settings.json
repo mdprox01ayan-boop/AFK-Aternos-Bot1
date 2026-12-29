@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "BOT01",
+    "username": "prox01",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "abhimc.minehost.gg",
+    "port": 10894,
     "version": "",
     "try-creative": false
   },
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": false,
-      "password": "chalol78"
+      "password": "prox01123"
     },
     "anti-afk": {
       "enabled": true,
