@@ -1,18 +1,18 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "BOT01",
+    "username": "prox01",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "abhimc.minehost.gg",
+    "port": 10894,
     "version": "",
     "try-creative": false
   },
   "position": {
-    "enabled": true,
+    "enabled": false,
     "x": 0,
     "y": 100,
     "z": 0
@@ -29,7 +29,7 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 60,
       "messages": [
         "I'm a regular player",
         "Subscribe to Slobos!",
